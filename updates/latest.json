@@ -1,15 +1,21 @@
 {
-  "version": "1.6.2",
+  "version": "1.7.0",
   "shell": 1,
   "notes": [
-    "The bottom bar is now Today, Library, Search, Plays and Scan."
+    "A short walkthrough on the real buttons the first time you open this version. Replay it any time in Settings.",
+    "Plays: tap a day to see everything you played, and remove a play logged by mistake. Latest plays has an Edit button too.",
+    "Song names now find records you own even if you never opened them, and you can log the next side right away.",
+    "Another copy asks before adding one.",
+    "Facts and stories stick to the album: no more stray quotes, old news or articles about other records. Producers and band members are filled in.",
+    "Fixed: the log sheet running off the screen on long titles, a play lost when closing the app right after logging, overlapping jump labels, the wrong cover in the visualizer, and wrong dates on some photos.",
+    "Easier to read and use: a gear for Settings, stronger outlines, larger buttons, larger text that fits, and full keyboard and screen reader support in pop-ups."
   ],
   "js": {
-    "path": "1.6.2/app.js",
-    "sha256": "007f68dcb2600063020e8af748cc15da67d1c2596bfc72bc147599ba390b705a"
+    "path": "1.7.0/app.js",
+    "sha256": "e96107954fe4a0f3a517d210ce7e2dd040b9b76541448b12c5e283541c9b2768"
   },
   "css": {
-    "path": "1.6.2/app.css",
-    "sha256": "4e38ab0530f6cc28f23bacbc5ff079ebe20a6ff40e2adc2aeecc21e8d92049e3"
+    "path": "1.7.0/app.css",
+    "sha256": "c676bb448daf281dd8300462f35fb315297eccee09ed3434cdbc67201331b211"
   }
 }
