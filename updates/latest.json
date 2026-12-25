@@ -1,15 +1,15 @@
 {
-  "version": "1.6.1",
+  "version": "1.6.2",
   "shell": 1,
   "notes": [
-    "The bottom bar is now Today, Plays, Search, Library and Scan."
+    "The bottom bar is now Today, Library, Search, Plays and Scan."
   ],
   "js": {
-    "path": "1.6.1/app.js",
-    "sha256": "0fa0fbcdb8de93db56ef7bb31c106e28b721ef762e20132dfe48e91ca032e001"
+    "path": "1.6.2/app.js",
+    "sha256": "007f68dcb2600063020e8af748cc15da67d1c2596bfc72bc147599ba390b705a"
   },
   "css": {
-    "path": "1.6.1/app.css",
+    "path": "1.6.2/app.css",
     "sha256": "4e38ab0530f6cc28f23bacbc5ff079ebe20a6ff40e2adc2aeecc21e8d92049e3"
   }
 }
