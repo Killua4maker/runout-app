@@ -1,19 +1,16 @@
 {
-  "version": "1.5.0",
+  "version": "1.5.1",
   "shell": 1,
   "notes": [
-    "Song names: while the visualizer listens to your turntable, it can name the song and find the record on your shelf. Turn it on in Settings with a free AudioTag key.",
-    "The iPhone microphone part is rebuilt, and Settings has a live microphone test.",
-    "Tap the fact on Today, or The story on any record, for a full page: how the album was made, its producers and players and what else they made, influences, tour and album photos, and articles from the music press.",
-    "Facts now also come from MusicBrainz, Wikidata and music magazines, each with its source.",
-    "Today: the record is centered, and the greeting is smaller."
+    "Today opens with the record of the day. The greeting sits right under it.",
+    "Pull something for me is now above Released on this day."
   ],
   "js": {
-    "path": "1.5.0/app.js",
-    "sha256": "fcfbac2733198b2b85fa13fa5239655be4567a6b45e997710ea3aef56eb712f9"
+    "path": "1.5.1/app.js",
+    "sha256": "8c1713c0da33716a557c2a5cee0c0575b641e2c92ba2fcd3c049824b2f8cd781"
   },
   "css": {
-    "path": "1.5.0/app.css",
-    "sha256": "6636b83db9ca91998a43e3dbfa8454ecb838fbe0d14ea367a0aeb0a0af366c04"
+    "path": "1.5.1/app.css",
+    "sha256": "14264d3751d51e0fde0a66b871e56fc27f680ed8a5d6ebf9f33ddcbde697d335"
   }
 }
