@@ -1,17 +1,16 @@
 {
-  "version": "1.7.1",
+  "version": "1.7.2",
   "shell": 1,
   "notes": [
-    "Walkthrough: every box now stays clear of the notch and the edges, and moves to the middle or bottom when there's no room at the top.",
-    "Walkthrough: boxes disappear the moment you tap, and there's a new step for the Today page.",
-    "Walkthrough: shorter pause between steps, and finishing from Settings no longer causes an error behind the scenes."
+    "Walkthrough: the box on step 2 holds still while you flip through your records, and always stays on top. The album name is hidden for that step.",
+    "Walkthrough: Next stays on screen after you turn on the microphone, and the box tells you what it's hearing."
   ],
   "js": {
-    "path": "1.7.1/app.js",
-    "sha256": "7aa51d8789a345df62457da91ff6129e51509fa3f059d2acccffa46a53b1c275"
+    "path": "1.7.2/app.js",
+    "sha256": "151f3ae45720aa760b588bb7719e3b6bdfabde1effd0c7a2515525d6e41896f1"
   },
   "css": {
-    "path": "1.7.1/app.css",
-    "sha256": "57d1ad001dca717aa936c58ee7b431083ca16d8ecbca79a6316675d0f4b2d867"
+    "path": "1.7.2/app.css",
+    "sha256": "4b83d182244e45e36b16b43f1fac4f56b8da1b4251d72320002e82ace0784568"
   }
 }
