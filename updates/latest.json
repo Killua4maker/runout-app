@@ -1,20 +1,18 @@
 {
-  "version": "1.3.0",
+  "version": "1.4.0",
   "shell": 1,
   "notes": [
-    "Today greets you by name, by the time on your device. Tap the pencil to change the name.",
-    "Today has facts about the day's record, from Wikipedia and Discogs. Pull something for me moved below Released on this day.",
-    "Library: search and filters are on the left, Collection and Wantlist in the middle, visualizer and settings on the right.",
-    "The record page stays put and only scrolls up and down.",
-    "Settings shows microphone and camera permissions, with a button to allow each.",
-    "iPhone: the visualizer has its own microphone part, which asks for permission. This one needs a new install."
+    "Sign in with Discogs. Its page lets you use Google, Apple, Facebook or email. A personal token still works. The button comes with the 1.4.0 install.",
+    "Profiles: each one has its own Discogs account, name, plays, crate and settings. Tap your record on Today to switch or add one.",
+    "Your name is chosen once, when a profile is set up. The edit button on Today is gone.",
+    "iPhone: the visualizer has its own microphone part, which asks for permission. It also comes with the 1.4.0 install."
   ],
   "js": {
-    "path": "1.3.0/app.js",
-    "sha256": "afa3dd178f7e60cf3b761731f4ac100ebee6a8f1bb356c3ee72089b0ac83c857"
+    "path": "1.4.0/app.js",
+    "sha256": "c4f8bd991bf098ad1ee75827606f973425e0eab30e97725baf49866d29a7341c"
   },
   "css": {
-    "path": "1.3.0/app.css",
-    "sha256": "816bb18dd28ec1d542d4702ee549ae956989b0f84c569c94cb0ce3ce66a9bbc6"
+    "path": "1.4.0/app.css",
+    "sha256": "72c4fd8d1ff97101bd49577ef808345f2ee15bbfca0d402686b7156697e77546"
   }
 }
