@@ -1,16 +1,20 @@
 {
-  "version": "1.2.1",
+  "version": "1.3.0",
   "shell": 1,
   "notes": [
-    "The first update to arrive inside the app.",
-    "Color and catalog now use American spelling."
+    "Today greets you by name, by the time on your device. Tap the pencil to change the name.",
+    "Today has facts about the day's record, from Wikipedia and Discogs. Pull something for me moved below Released on this day.",
+    "Library: search and filters are on the left, Collection and Wantlist in the middle, visualizer and settings on the right.",
+    "The record page stays put and only scrolls up and down.",
+    "Settings shows microphone and camera permissions, with a button to allow each.",
+    "iPhone: the visualizer has its own microphone part, which asks for permission. This one needs a new install."
   ],
   "js": {
-    "path": "1.2.1/app.js",
-    "sha256": "6d0b822a0dbab5d6eab9e1b51ff621e02ca1b85fab81d89eb75f651ec4209498"
+    "path": "1.3.0/app.js",
+    "sha256": "afa3dd178f7e60cf3b761731f4ac100ebee6a8f1bb356c3ee72089b0ac83c857"
   },
   "css": {
-    "path": "1.2.1/app.css",
-    "sha256": "31a7c3db528175b0528fcd2a1d6ae034a7127d3f3f06174ce5dacd624f6b5e9a"
+    "path": "1.3.0/app.css",
+    "sha256": "816bb18dd28ec1d542d4702ee549ae956989b0f84c569c94cb0ce3ce66a9bbc6"
   }
 }
