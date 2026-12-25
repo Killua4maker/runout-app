@@ -1,16 +1,15 @@
 {
-  "version": "1.6.0",
+  "version": "1.6.1",
   "shell": 1,
   "notes": [
-    "Log a play now asks what you played. Tap a side, open a side to pick single songs, or log the whole record.",
-    "Plays has a Latest plays list that shows which side or songs you played."
+    "The bottom bar is now Today, Plays, Search, Library and Scan."
   ],
   "js": {
-    "path": "1.6.0/app.js",
-    "sha256": "b98aa47a82bd74976e842725db14ffeec8fbb9004b908005f795de693396e637"
+    "path": "1.6.1/app.js",
+    "sha256": "0fa0fbcdb8de93db56ef7bb31c106e28b721ef762e20132dfe48e91ca032e001"
   },
   "css": {
-    "path": "1.6.0/app.css",
+    "path": "1.6.1/app.css",
     "sha256": "4e38ab0530f6cc28f23bacbc5ff079ebe20a6ff40e2adc2aeecc21e8d92049e3"
   }
 }
