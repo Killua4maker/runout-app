@@ -1,0 +1,16 @@
+{
+  "version": "1.2.1",
+  "shell": 1,
+  "notes": [
+    "The first update to arrive inside the app.",
+    "Color and catalog now use American spelling."
+  ],
+  "js": {
+    "path": "1.2.1/app.js",
+    "sha256": "6d0b822a0dbab5d6eab9e1b51ff621e02ca1b85fab81d89eb75f651ec4209498"
+  },
+  "css": {
+    "path": "1.2.1/app.css",
+    "sha256": "31a7c3db528175b0528fcd2a1d6ae034a7127d3f3f06174ce5dacd624f6b5e9a"
+  }
+}
